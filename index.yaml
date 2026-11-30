@@ -158,6 +158,16 @@ entries:
   kuzzle:
   - apiVersion: v2
     appVersion: 2.56.0
+    created: "2026-11-30T10:13:33.310497136Z"
+    description: Kuzzle Kubernetes chart
+    digest: 8c3227a1005712db11c908b4c14e84aa8a02096acaf53344e141b3dad7f89feb
+    name: kuzzle
+    type: application
+    urls:
+    - https://github.com/kuzzleio/helm-charts/releases/download/kuzzle-1.16.0/kuzzle-1.16.0.tgz
+    version: 1.16.0
+  - apiVersion: v2
+    appVersion: 2.56.0
     created: "2026-10-15T20:14:04.915607426Z"
     description: Kuzzle Kubernetes chart
     digest: bceca0d4e904df8e2ba7215fca2c8b1010e475c0ea3d989b63566768273dcaf1
@@ -523,6 +533,26 @@ entries:
     - https://github.com/kuzzleio/helm-charts/releases/download/paas-keycloak-0.1.0/paas-keycloak-0.1.0.tgz
     version: 0.1.0
   paas-kuzzle:
+  - apiVersion: v2
+    appVersion: 2.56.0
+    created: "2026-11-30T10:13:33.470549989Z"
+    dependencies:
+    - name: kuzzle
+      repository: file://../kuzzle
+      version: 1.16.0
+    - name: elasticsearch
+      repository: https://helm.elastic.co/
+      version: 7.17.3
+    - name: redis
+      repository: https://charts.bitnami.com/bitnami/
+      version: 22.0.7
+    description: Kuzzle v2, redis v8 and elasticsearch v7 under the same roof
+    digest: 5be8744f6ae80ca2b43019fcac21fb1f11f715495d4251cafe38179aaac74bd7
+    name: paas-kuzzle
+    type: application
+    urls:
+    - https://github.com/kuzzleio/helm-charts/releases/download/paas-kuzzle-3.5.0/paas-kuzzle-3.5.0.tgz
+    version: 3.5.0
   - apiVersion: v2
     appVersion: 2.56.0
     created: "2026-10-15T20:14:05.148121435Z"
@@ -1140,6 +1170,27 @@ entries:
   paas-kuzzle-es8:
   - apiVersion: v2
     appVersion: 2.56.0
+    created: "2026-11-30T10:13:33.647616212Z"
+    dependencies:
+    - name: kuzzle
+      repository: file://../kuzzle
+      version: 1.16.0
+    - alias: elasticsearch
+      name: elasticsearch-8
+      repository: file://../elasticsearch-8
+      version: 21.7.0
+    - name: redis
+      repository: https://charts.bitnami.com/bitnami/
+      version: 25.4.1
+    description: Kuzzle v2, redis v8 and elasticsearch v8 under the same roof
+    digest: a6b679f531e9a12467195c1708efb93b2b12e4cd7d2177672374b21a3087fbbc
+    name: paas-kuzzle-es8
+    type: application
+    urls:
+    - https://github.com/kuzzleio/helm-charts/releases/download/paas-kuzzle-es8-1.9.0/paas-kuzzle-es8-1.9.0.tgz
+    version: 1.9.0
+  - apiVersion: v2
+    appVersion: 2.56.0
     created: "2026-10-15T20:14:05.474485422Z"
     dependencies:
     - name: kuzzle
@@ -1647,4 +1698,4 @@ entries:
     urls:
     - https://github.com/kuzzleio/helm-charts/releases/download/webapp-0.1.0/webapp-0.1.0.tgz
     version: 0.1.0
-generated: "2026-10-15T20:14:05.474869119Z"
+generated: "2026-11-30T10:13:33.647825769Z"
