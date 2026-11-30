@@ -1,6 +1,6 @@
 # kuzzle
 
-![Version: 1.15.0](https://img.shields.io/badge/Version-1.15.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.56.0](https://img.shields.io/badge/AppVersion-2.56.0-informational?style=flat-square)
+![Version: 1.16.0](https://img.shields.io/badge/Version-1.16.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.56.0](https://img.shields.io/badge/AppVersion-2.56.0-informational?style=flat-square)
 
 Kuzzle Kubernetes chart
 
@@ -38,6 +38,7 @@ Kuzzle Kubernetes chart
 | nodeSelector | object | `{}` | Node labels for pod assignment |
 | podLabels | object | `{}` | Extra labels added to the pod template metadata |
 | podMonitor.enabled | bool | `false` | Render a PodMonitor for the Kuzzle pods (requires the `monitoring.coreos.com/v1` CRD) |
+| podMonitor.honorLabels | bool | `true` | When true, the labels Kuzzle exposes win over the target labels. When false, the target labels (`namespace`, `pod`, `targetLabels`) win and the module's conflicting labels become `exported_*`: prefer false when the namespace routes series between tenants |
 | podMonitor.interval | string | `"60s"` | Scrape interval |
 | podMonitor.labels | object | `{}` | Extra labels on the PodMonitor, e.g. to match a collector's selector |
 | podMonitor.secretKey | string | `"api-key"` | Key of the API key in that Secret |

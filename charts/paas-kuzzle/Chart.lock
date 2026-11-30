@@ -1,12 +1,12 @@
 dependencies:
 - name: kuzzle
   repository: file://../kuzzle
-  version: 1.15.0
+  version: 1.16.0
 - name: elasticsearch
   repository: https://helm.elastic.co/
   version: 7.17.3
 - name: redis
   repository: https://charts.bitnami.com/bitnami/
   version: 22.0.7
-digest: sha256:9a48edf6abcb19a0218417783bc135519c4db288f7ee67148987e536c6c82409
-generated: "2026-10-15T21:36:48.494515+02:00"
+digest: sha256:b1da6c5c988edb86ceed7864f7019c1ceddbb25f93093f53f3175ab3b458e23e
+generated: "2026-11-29T21:31:25.25241+01:00"

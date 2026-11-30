@@ -156,6 +156,8 @@ podMonitor:
   labels: {}
   # -- Labels set on the scrape target, so that `up` and `scrape_*` carry them too (e.g. `project`, `environment`)
   targetLabels: {}
+  # -- When true, the labels Kuzzle exposes win over the target labels. When false, the target labels (`namespace`, `pod`, `targetLabels`) win and the module's conflicting labels become `exported_*`: prefer false when the namespace routes series between tenants
+  honorLabels: true
 
 # -- Security context for the main Kuzzle container
 securityContext: {}
